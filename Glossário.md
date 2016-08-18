@@ -22,17 +22,15 @@ MSG - Mensagem.
 
 NC - Necessidades. Sigla utilizada para auxiliar na rastreabilidade das necessidades do sistema.
 
-RBAC - Role-based access control.
+RBAC - Role-based Access Control, em português, controle de acesso baseado em delegação de papéis.
 
 RF - Requisitos Funcionais. Sigla utilizada para auxiliar na rastreabilidade dos requisitos do sistema.
 
 RN - Regra de Negócio.
 
-SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das melhores práticas de Engenharia de Software
-
+SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das melhores práticas de Engenharia de Software.
 
 ***
-
 ## Termos Conceituais:
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 
@@ -50,22 +48,19 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### D
 
-**Desenho de Software -** O termo Desenho de Software, no contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é também, segundo o (SWEBOK),o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
+**Desenho de Software -** No contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é também, segundo o SWEBOK, o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### E
 
-
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
 
-
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### G
-
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -74,8 +69,6 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### I
-
-
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -128,6 +121,7 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### U
+
 **Usuário -** Termo associado a quem irá interagir com o sistema de forma direto.
 
 ****
@@ -153,7 +147,7 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 
-## Termos Técnincos:
+## Termos Técnicos:
 
 ### A
 
@@ -189,7 +183,6 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 
 **Fluxo Principal -** Lista de atividades sequenciais que descrevem como a funcionalidade procederá caso tudo ocorra conforme previsto.
 
-
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### G
@@ -215,6 +208,7 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### L
+
 **Login -** O ato de ser autenticado pelo sistema, utilizando um nome de usuário e uma senha definidos no ato do cadastro.
 
 ****
@@ -237,7 +231,6 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### P
 
-
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### Q
@@ -246,13 +239,13 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### R
 
-**Rails -**O Rails é um "meta-framework" (ou seja, um framework de frameworks), composto de vários frameworks.
+**Rails -** É um metaframework para desenvolvimento de aplicações web escrito com a linguagem _Ruby_.
 
-**Requisitos Funcionais -**  Requisito de sistema de software que especifica uma função que o sistema ou componente deve ser capaz de realizar.
+**Requisitos Funcionais -** Requisito de sistema de software que especifica uma função que o sistema ou componente deve ser capaz de realizar.
 
-**Requisitos Não-Funcionais -**  São os requisitos relacionados ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção e tecnologias envolvidas.
+**Requisitos Não-Funcionais -** São os requisitos relacionados ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção e tecnologias envolvidas.
 
-**Ruby -** O Ruby é uma linguagem interpretada (atualmente), orientada a objetos, com características de linguagens funcionais e extremamente dinâmica.
+**Ruby -** É uma linguagem interpretada, orientada a objetos, com características de linguagens funcionais e extremamente dinâmica.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)

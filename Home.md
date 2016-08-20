@@ -1,4 +1,4 @@
-## Bem vindo à wiki de Desenho.2016_2 !
+## Bem vindo à wiki do projeto Easy Cook!
 
 Projeto desenvolvido na disciplina de Desenho de Software durante o segundo semestre de 2016.
 

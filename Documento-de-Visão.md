@@ -88,10 +88,18 @@ A partir da análise das necessidades observadas no tópico 3.3 (CREATE LINK), f
 |:---:|:---:|:---:|
 | NC01| CR01| ...|
 
-## 6 - Requisitos Funcionais
+## 6 - Requisitos
+
+(INSERT TEXT)
+
+### 6.1 - Funcionais
 
 A tabela contida nessa seção apresenta todos os requisitos identificados a partir das características, mostrando as funcionalidades que estarão presentes no sistema.
 
 | Identificador da Característica | Identificador dos Requisitos | Descrição |
 |:---:|:---:|:---:|
 | CR01 | RF01 | ...|
+
+### 6.2 - Não-funcionais
+
+(INSERT TEXT)

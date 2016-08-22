@@ -4,7 +4,7 @@
 |:---:|:---:|:---:|:---:|
 | 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo Markes|
 | 22/08/2016| 0.2| Atualização do Documento| Felipe Duerno e Leonardo Cambraia|
-| 22/08/2016| 0.3| Atualização da seção 3.3<br>Atualização da seção 5| Lucas Rufino Travassos|
+| 22/08/2016| 0.3| Atualização da seção 3.3<br>Atualização da seção 5<br> Atualização da seção 6| Lucas Rufino Travassos|
 
 ***
 ## 1 - Introdução
@@ -92,10 +92,11 @@ A partir da análise das necessidades observadas no [tópico 3.3](#pnue), foi po
 | NC01| CR01<br><br>CR02| Permitir a criação de um perfil<br><br>Permitir avaliar receitas|
 | NC02| CR03<br><br>CR04| Permitir controle de ingredientes<br><br>Permitir a busca de receitas por ingredientes|
 | NC03| CR05<br><br><br>CR06<br><br><br>CR07| Permitir controle de recitas no banco de dados<br><br>Permitir a busca de receitas utilizando filtros<br><br>Permitir análise da avaliação da receita|
+| NC04| CRNF01| Validar perfil|
 
 ## 6 - Requisitos
 
-(INSERT TEXT)
+Os requisitos estão distintos em funcionais e não funcionais.
 
 ### 6.1 - Funcionais
 
@@ -103,8 +104,14 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 
 | Identificador da Característica | Identificador dos Requisitos | Descrição |
 |:---:|:---:|:---:|
-| CR01 | RF01 | ...|
+| CR01 | RF01<br><br><br>RF02<br><br><br>RF03<br><br><br>RF04<br><br><br>RF05 | O sistema deverá permitir a criação de um perfil no sistema<br><br>O sistema deverá permitir editar o perfil<br><br>O sistema deverá permitir visualizar o perfil<br><br>O sistema deverá permitir excluir o perfil<br><br>O sistema deverá permitir que o usuário receba o título de _cheff_ ao inserir uma receita|
+| CR02 | RF06<br><br>RF07 | O sistema deverá permitir que o usuário aprove uma receita<br><br>O sistema deverá permitir que o usuário desaprove uma receita|
+| CR03 | RF08<br><br><br>RF09<br><br><br>RF10<br><br><br>RF11 | O sistema deverá permitir a inserção de um ingrediente no banco de dados<br><br>O sistema deverá permitir editar o ingreditente<br><br>O sistema deverá permitir visualizar o ingrediente<br><br>O sistema deverá permitir excluir o ingrediente|
+| CR05 | RF12<br><br><br>RF13<br><br><br>RF14<br><br><br>RF15 | O sistema deverá permitir a inserção de uma receita no banco de dados<br><br>O sistema deverá permitir editar a receita<br><br>O sistema deverá permitir visualizar a receita<br><br>O sistema deverá permitir excluir a receita|
+| CR06 | RF16 | O sistema deverá permitir pesquisar as receitas através da selação de ingredientes|
 
 ### 6.2 - Não-funcionais
 
-(INSERT TEXT)
+| Identificador da Característica | Identificador dos Requisitos | Descrição |
+|:---:|:---:|:---:|
+| CRNF01 | RNF01| O sistema deverá verificar se perfil de usuário já existe no sistema

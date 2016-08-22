@@ -19,9 +19,9 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 
 ## 3 - Cronograma
 
-| Iteração| Fase| Atividade| Responsável|
+| Iteração| Fase| Atividade| Revisor|
 |:---:|:-------:|:-----------------------:|:------------:|
-| 01 | **Concepção** | Elaborar Documento de Visão | Paulo |
+| **01** | **Concepção** | Elaborar Documento de Visão | Paulo |
 | | | Elaborar Glossário | Felipe |
 | | | Identificar Regras de Negócio | Leonardo |
 | | | Mapear Diagrama de Caso de Uso | Lucas |
@@ -32,8 +32,18 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Definir Folha de Estilo | Felipe |
 | | **Construção** | Realizar Dojô de _Ruby on Rails_ | Felipe |
 | | | Iniciar desenvolvimento do Caso de Uso priorizado | Lucas |
-
-**Obs.:** Os nomes indicados no campo 'Responsável' não se limita a quem executará a tarefa, mas ao responsável por garantir que a tarefa seja realizada com a qualidade necessária.
+| | | | |
+| **02** | **Concepção** | Atualizar  Documento de Visão | Leonardo |
+| | | Atualizar Diagrama de Classes | Lucas |
+| | | Revisar dados referentes à primeira apresentação | Paulo |
+| | **Elaboração** | Especificar Casos de Uso | Leonardo | 
+| | | Atualizar Especificação Suplementar | Felipe |
+| | | Identificar Modelo de Domínio | Lucas | 
+| | | Elaborar Contrato de Operações | Paulo | 
+| | | Elaborar Documento de Arquitetura | Felipe |
+| | **Construção** | Atualizar código já desenvolvido | Leonardo |
+| | | Iniciar desenvolvimento de testes | Lucas |
+| | | Dar continuidade ao desenvolvimento do código | Felipe |
 
 ## 4 - Refinamento da documentação
 

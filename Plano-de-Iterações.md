@@ -4,6 +4,7 @@
 |:---:|:-----:|:--------:|:----:|
 | 18/08/2016| 0.1| Criação da estrutura do documento| Paulo Markes|
 | 18/08/2016| 0.2| Elaboração do documento| Lucas Rufino, Paulo Markes|
+| 22/08/2016| 1.0| Inserção do cronograma | Paulo Markes|
 
 ***
 

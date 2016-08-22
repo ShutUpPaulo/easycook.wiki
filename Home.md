@@ -1,4 +1,4 @@
-## Bem vindo à wiki do projeto Easy Cook!
+## Bem vindo à wiki do projeto EasyCook!
 
 Projeto desenvolvido na disciplina de Desenho de Software durante o segundo semestre de 2016.
 

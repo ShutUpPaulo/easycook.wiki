@@ -4,6 +4,7 @@
 |:---:|:---:|:---:|:---:|
 | 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo Markes|
 | 22/08/2016| 0.2| Atualização do Documento| Felipe Duerno e Leonardo Cambraia|
+| 22/08/2016| 0.3| Atualização da seção 3.3<br>Atualização da seção 5| Lucas Rufino Travassos|
 
 ***
 ## 1 - Introdução
@@ -68,9 +69,9 @@ A tabela abaixo determina as principais responsabilidades de cada usuário.
 | Usuário não-registrado| Usuário que não possui cadastro na aplicação| É responsável por pesquisar receitas disponíveis na aplicação|
 | Administrador| Administrador da aplicação| É responsável por manter a integridade dos dados fornecidos pelos usuários registrados|
 
-### 3.3 - Principais necessidades dos usuários e envolvidos
+### <a name="pnue"></a> 3.3 - Principais necessidades dos usuários e envolvidos
 
-Nessa seção serão apresentadas as necessidades identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
+A tabela a baixo apresenta as necessidades identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
 
 | Identificador | Necessidade | Soluções Propostas |
 |:---:|:---:|:---:|
@@ -84,11 +85,13 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 ## 5 - Recursos do Produto
 
-A partir da análise das necessidades observadas no tópico 3.3 (CREATE LINK), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir.
+A partir da análise das necessidades observadas no [tópico 3.3](#pnue), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir.
 
 | Identificador de Necessidades | Identificador das Características | Descrição |
 |:---:|:---:|:---:|
-| NC01| CR01| ...|
+| NC01| CR01<br><br>CR02| Permitir a criação de um perfil<br><br>Permitir avaliar receitas|
+| NC02| CR03<br><br>CR04| Permitir controle de ingredientes<br><br>Permitir a busca de receitas por ingredientes|
+| NC03| CR05<br><br><br>CR06<br><br><br>CR07| Permitir controle de recitas no banco de dados<br><br>Permitir a busca de receitas utilizando filtros<br><br>Permitir análise da avaliação da receita|
 
 ## 6 - Requisitos
 

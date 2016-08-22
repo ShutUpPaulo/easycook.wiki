@@ -1,7 +1,7 @@
 ### Histórico de Versão
 
 | Data| Versão| Descrição| Autor|
-|:---:|:-----:|:--------:|:----:|
+|:---:|:---:|:---:|:---:|
 | 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo Markes|
 | 22/08/2016| 0.2| Atualização do Documento| Felipe Duerno e Leonardo Cambraia|
 
@@ -18,8 +18,8 @@ Esse tópico apresentará de forma detalhada o problema a ser solucionado, bem c
 
 Foi utilizado um _framework_ de descrição de problemas para apresentar de forma mais intuitiva, objetiva e organizada o problema.
 
-|                 |              |
-| :-------------: |:-------------|
+|   |   |
+| :---: |:---|
 | **O problema:**| Não conseguir cozinhar|
 | **Afeta:**| Pessoas que querem fazer receitas mas não fazem ideia de por onde começar|
 | **Cujo impacto é:**| Prejuízo na saúde das pessoas que acabam tendendo a consumir _fast food_ ou alimentos instantâneos, com muitos elementos nocivos à saúde.|
@@ -35,8 +35,8 @@ Figura 1 - Fishbone. Fonte: Autor.
 
 Nesse item é apresentado o objetivo principal do _EasyCook_ e sua importância para seus usuários. Além disso, é apresentada uma breve comparação com outra ferramenta que pode ser considerada uma concorrente.
 
-|                 |              |
-| :-------------|:-------------|
+|   |   |
+| :---|:---|
 | **Para** | Pessoas que não sabem cozinhar ou com pouca experiência na cozinha |
 | **Que** | Tem vontade de preparar novas receitas, mas não sabem o que preparar com os alimentos que possuem |
 | **O** | _EasyCook_ |
@@ -55,44 +55,43 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 | Responsabilidades| Descrição| Nome|
 |:---:|:---:|:---:|
 | Desenvolvedor| Responsável por desenvolver e testar o sistema de acordo com as regras predefinidas | Felipe Duerno, Leonardo Cambraia, Lucas Rufino, Paulo Markes | 
-| Gerente de projeto| Responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_ | Lucas Rufino |
-| Avaliador| Responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na evolução dos artefatos gerados | Milene Serrano |
+| Gerente de projeto| Responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_ | Paulo Markes |
+| Revisor| Responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na manutenção da qualidade dos artefatos gerados | Leonardo Cambraia |
 
 ### 3.2 - Descrição dos usuários
 
-A tabela abaixo determina as principais responsabilidades de cada usuário além de uma breve descrição de cada um.
+A tabela abaixo determina as principais responsabilidades de cada usuário.
 
 | Nome| Descrição| Responsabilidades|
-|:-------:|:----------------:|:------------------------------------------:|
-
+|:---:|:---:|:---:|
+| Usuário registrado| Usuário que possui cadastro e realizou _login_ na aplicação| É responsável por pesquisar receitas disponíveis na aplicação, avalia-las e inserir novas receitas|
+| Usuário não-registrado| Usuário que não possui cadastro na aplicação| É responsável por pesquisar receitas disponíveis na aplicação|
+| Administrador| Administrador da aplicação| É responsável por manter a integridade dos dados fornecidos pelos usuários registrados|
 
 ### 3.3 - Principais necessidades dos usuários e envolvidos
 
-Nessa seção serão apresentadas as necessidades dos usuários identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
+Nessa seção serão apresentadas as necessidades identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
 
 | Identificador | Necessidade | Soluções Propostas |
-|:------:|:----------------:|:--------------------------:|
-| NC01 |  | |
-
+|:---:|:---:|:---:|
+| NC01| ...| ...|
 
 ## 4 - Visão Geral do Produto
 
-
+O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receitas, e seu compartilhamento, tendo como diferencial a possibilidade de busca de receitas através dos ingredientes disponíveis no momento.
 
 ## 5 - Recursos do Produto
 
-A partir da análise das necessidades observadas no tópico 3, foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir. 
+A partir da análise das necessidades observadas no tópico 3.3 (CREATE LINK), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir. 
 
 | Identificador de Necessidades | Identificador das Características | Descrição |
-|:-----------:|:--------------:|:---------------------------:|
-| NC01 | CR01 | Permitir a criação de um perfil |
+|:---:|:---:|:---:|
+| NC01| CR01| ...|
 
 ## 6 - Requisitos Funcionais
 
 A tabela contida nessa seção apresenta todos os requisitos identificados a partir das características, mostrando as funcionalidades que estarão presentes no sistema.
 
 | Identificador da Característica | Identificador dos Requisitos | Descrição |
-|:-----------:|:-----------:|:-------------------------:|
-| CR01 | RF01 | O sistema deverá permitir que o membro crie um perfil no sistema |
-|      | RF02 | O sistema deverá permitir que o membro edite o seu perfil |
-|      | RF03 | O sistema deverá permitir que o membro exclua o seu perfil |
+|:---:|:---:|:---:|
+| CR01 | RF01 | ...|

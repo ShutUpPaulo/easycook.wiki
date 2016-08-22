@@ -6,7 +6,7 @@
 * Diagrama de Casos de Uso
 * [Documento de Visão] (Documento-de-Visão)
 * [Glossário] (Glossário)
-* [Plano de Iteração] (Plano-de-Iterações)
+* [Plano de Iterações] (Plano-de-Iterações)
 * Regras de Negócio
 
 ###### Fase de Elaboração

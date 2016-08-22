@@ -50,11 +50,11 @@ Essa seção apresenta quem são os _stakeholders_ do projeto, os tipos de usuá
 
 ### 3.1 - Descrição dos _Stakeholders_
 
-Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, isso é, todos os envolvidos no projeto. 
+Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, isso é, todos os envolvidos no projeto.
 
 | Responsabilidades| Descrição| Nome|
 |:---:|:---:|:---:|
-| Desenvolvedor| Responsável por desenvolver e testar o sistema de acordo com as regras predefinidas | Felipe Duerno, Leonardo Cambraia, Lucas Rufino, Paulo Markes | 
+| Desenvolvedor| Responsável por desenvolver e testar o sistema de acordo com as regras predefinidas | Felipe Duerno, Leonardo Cambraia, Lucas Rufino, Paulo Markes |
 | Gerente de projeto| Responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_ | Paulo Markes |
 | Revisor| Responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na manutenção da qualidade dos artefatos gerados | Leonardo Cambraia |
 
@@ -74,7 +74,9 @@ Nessa seção serão apresentadas as necessidades identificadas até o momento e
 
 | Identificador | Necessidade | Soluções Propostas |
 |:---:|:---:|:---:|
-| NC01| ...| ...|
+| NC01| Gerenciar Usuário| Sistema de Login|
+| NC02| Gerenciar Ingredientes| Página para a inclusão, exclusão e edição de ingredientes|
+| NC03| Gerenciar Receitas| Página para inclusão, exclusão, edição e avaliação de receitas|
 
 ## 4 - Visão Geral do Produto
 
@@ -82,7 +84,7 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 ## 5 - Recursos do Produto
 
-A partir da análise das necessidades observadas no tópico 3.3 (CREATE LINK), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir. 
+A partir da análise das necessidades observadas no tópico 3.3 (CREATE LINK), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir.
 
 | Identificador de Necessidades | Identificador das Características | Descrição |
 |:---:|:---:|:---:|

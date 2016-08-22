@@ -1,80 +1,48 @@
-
 ### Histórico de Versão
 
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo Markes|
-
+| 22/08/2016| 0.2| Atualização do Documento| Felipe Duerno e Leonardo Cambraia|
 
 ***
 ## 1 - Introdução
 
-Esse documento tem por objetivo apresentar o contexto de forma mais detalhada, abordando pontos mais específicos do projeto em questão. Entre esses pontos, estão as necessidades, características e requisitos funcionais do projeto, além de apresentar a descrição de todos os envolvidos com o projeto suas principais necessidades.
+Esse documento tem por objetivo apresentar o contexto de forma mais detalhada, abordando pontos mais específicos do projeto _EasyCook_. Entre esses pontos estão as necessidades, características e requisitos funcionais do projeto, além de apresentar a descrição de todos os envolvidos e suas principais necessidades.
 
-## 2 - Estabelecimento do Produto
+## 2 - Problema
 
-Esse tópico apresentará de forma detalhada o problema que o projeto irá atacar, bem como o diagrama de causas-efeitos e a sentença de posição do produto. A principal função dessa seção é explicar a existencia do projeto.
+Esse tópico apresentará de forma detalhada o problema a ser solucionado, bem como o diagrama de causa-efeito e a sentença de posição do produto. A principal função dessa seção é explicar a motivação por trás do projeto.
 
 ### 2.1 - Descrição do problema
 
-Para descrição do problema foi utilizada uma tabela padrão de descrição de problemas para apresentar de forma mais intuitiva, objetiva e organizada o problema por trás do projeto.
+Foi utilizado um _framework_ de descrição de problemas para apresentar de forma mais intuitiva, objetiva e organizada o problema.
 
-<table>
-  <tr>
-    <td>O problema:</td>
-    <td> Falta de experiência na cozinha</td>
-  </tr>
-  <tr>
-    <td>Afeta:</td>
-    <td>Pessoas que precisam/ querem fazer receitas mas não fazem ideia de por onde começar</td>
-  </tr>
-  <tr>
-    <td>Cujo impacto é:</td>
-    <td> Prejuízo na saude das pessoas que acabam tendendo a consumir _fast foods_ ou alimentos instanâneos, com muitos elementos nocivos à saude.</td>
-  </tr>
-  <tr>
-    <td>Uma solução bem sucedida seria:</td>
-    <td>Um sistema que auxilie a pessoa a elaborar um prato com os igredientes disponíveis na residência de cada um, diferente de outras opções que apenas listam as receitas.</td>
-  </tr>
-</table>
-Tabela 2 - Framework de descrição de problemas
+|                 |              |
+| :-------------: |:-------------|
+| **O problema:**| Não conseguir cozinhar|
+| **Afeta:**| Pessoas que querem fazer receitas mas não fazem ideia de por onde começar|
+| **Cujo impacto é:**| Prejuízo na saúde das pessoas que acabam tendendo a consumir _fast food_ ou alimentos instantâneos, com muitos elementos nocivos à saúde.|
+| **Uma solução bem sucedida seria:**| Um sistema que auxiliasse a pessoa a elaborar um prato com os ingredientes disponíveis em sua casa, diferente de outras opções que apenas listam as receitas.|
 
 ### 2.2 - Diagrama de causa-efeito
 
-O diagrama de causa-efeito, também conhecido como _fishbone_, apresenta as causas principais que levam ao problema. A figura abaixo apresenta as causas e o problema principal que levam ao [NOME DO PROJETO]
+O diagrama de causa-efeito, também conhecido como _fishbone_, apresenta as principais causas que levam ao problema. A figura abaixo apresenta as causas e o problema principal que levam ao _EasyCook_.
 
-Figura 1 - Fishbone. Fonte: autor
+Figura 1 - Fishbone. Fonte: Autor.
 
 ### 2.3 - Sentença de posição do produto
 
-Nesse item é apresentado o objetivo principal e a importância do projeto para os seus usuários, bem como uma comparação com uma outra ferramenta que pode ser uma concorrente em alguns dos aspectos abordados pelo sistema aqui proposto.
+Nesse item é apresentado o objetivo principal do _EasyCook_ e sua importância para seus usuários. Além disso, é apresentada uma breve comparação com outra ferramenta que pode ser considerada uma concorrente.
 
-<table>
-  <tr>
-    <td>Para</td>
-    <td> Pessoas indecisas (ou com pouca experiência na cozinha) </td>
-  </tr>
-  <tr>
-    <td> Que</td>
-    <td> Não sabem cozinhar ou não sabem quais pratos preparar com os alimentos que possuem </td>
-  </tr>
-  <tr>
-    <td> O (nome do produto) </td>
-    <td> [INSIRA AQUI O NOME DO PRODUTO]</td>
-  </tr>
-  <tr>
-    <td> Que </td>
-    <td> Auxilia na busca por receitas com os produtos disponíveis </td>
-  </tr>
-  <tr>
-    <td> Ao contrário do </td>
-    <td> Tudo Gostoso </td>
-  </tr>
-  <tr>
-    <td> O nosso produto </td>
-    <td> não se limita a ser apenas uma base de dados de receitas. </td>
-  </tr>
-</table>
+|                 |              |
+| :-------------|:-------------|
+| **Para** | Pessoas que não sabem cozinhar ou com pouca experiência na cozinha |
+| **Que** | Tem vontade de preparar novas receitas, mas não sabem o que preparar com os alimentos que possuem |
+| **O** | _EasyCook_ |
+| **Que** | Auxilia na busca por receitas com os ingredientes disponíveis em casa |
+| **Ao contrário do** | [Tudo Gostoso](http://www.tudogostoso.com.br/) |
+| **O nosso produto** | Não se limita a ser apenas uma base de dados de receitas. |
 
 ## 3 - Descrição dos Envolvidos e Usuários
 
@@ -82,14 +50,13 @@ Essa seção apresenta quem são os _stakeholders_ do projeto, os tipos de usuá
 
 ### 3.1 - Descrição dos _Stakeholders_
 
-Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, isso é, todos os envolvidos no projeto, mas não são necessariamente usuários finais. 
+Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, isso é, todos os envolvidos no projeto. 
 
 | Responsabilidades| Descrição| Nome|
-|:-------:|:----------------:|:------------------------------------------:|
-| Desenvolvedor | Quem irá desenvolver e testar o sistema proposto de acordo com as regras pré definidas | Felipe Duerno, Leonardo Cambraia, Lucas Rufino, Paulo Markes | 
-| Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | [QUEM?] | 
-| Avaliadora | Irá avaliar os artefatos produzidos durante o projeto, e dando um feedback para os desenvolvedores e o gerente, auxiliando na qualidade dos artefatos gerados futuramente | Milene Serrano | 
-
+|:---:|:---:|:---:|
+| Desenvolvedor| Responsável por desenvolver e testar o sistema de acordo com as regras predefinidas | Felipe Duerno, Leonardo Cambraia, Lucas Rufino, Paulo Markes | 
+| Gerente de projeto| Responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_ | Lucas Rufino |
+| Avaliador| Responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na evolução dos artefatos gerados | Milene Serrano |
 
 ### 3.2 - Descrição dos usuários
 

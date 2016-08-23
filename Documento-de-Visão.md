@@ -2,9 +2,10 @@
 
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
-| 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo Markes|
-| 22/08/2016| 0.2| Atualização do Documento| Felipe Duerno e Leonardo Cambraia|
-| 22/08/2016| 0.3| Atualização da seção 3.3<br>Atualização da seção 5<br> Atualização da seção 6| Lucas Rufino Travassos|
+| 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo|
+| 22/08/2016| 0.2| Atualização do documento até a seção 3.3| Felipe e Leonardo|
+| 22/08/2016| 0.3| Atualização a partir da seção 3.3| Lucas|
+| 23/08/2016| 0.4| Atualização dos requisitos funcionais do sistema| Felipe, Leonardo, Lucas e Paulo|
 
 ***
 ## 1 - Introdução
@@ -71,11 +72,11 @@ A tabela abaixo determina as principais responsabilidades de cada usuário.
 
 ### <a name="pnue"></a> 3.3 - Principais necessidades dos usuários e envolvidos
 
-A tabela a baixo apresenta as necessidades identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
+A tabela abaixo apresenta as necessidades identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
 
 | Identificador | Necessidade | Soluções Propostas |
 |:---:|:---:|:---:|
-| NC01| Gerenciar Usuário| Sistema de Login|
+| NC01| Gerenciar Usuário| Sistema de Login e gerenciamento de papéis|
 | NC02| Gerenciar Ingredientes| Página para a inclusão, exclusão e edição de ingredientes|
 | NC03| Gerenciar Receitas| Página para inclusão, exclusão, edição e avaliação de receitas|
 
@@ -85,14 +86,13 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 ## 5 - Recursos do Produto
 
-A partir da análise das necessidades observadas no [tópico 3.3](#pnue), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir.
+A partir da análise das necessidades observadas no [Tópico 3.3](#pnue), foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir.
 
 | Identificador de Necessidades | Identificador das Características | Descrição |
 |:---:|:---:|:---:|
-| NC01| CR01<br><br>CR02| Permitir a criação de um perfil<br><br>Permitir avaliar receitas|
-| NC02| CR03<br><br>CR04| Permitir controle de ingredientes<br><br>Permitir a busca de receitas por ingredientes|
-| NC03| CR05<br><br><br>CR06<br><br><br>CR07| Permitir controle de recitas no banco de dados<br><br>Permitir a busca de receitas utilizando filtros<br><br>Permitir análise da avaliação da receita|
-| NC04| CRNF01| Validar perfil|
+| NC01| CR01<br><br>CR02| Permitir a criação de um perfil<br><br>Permitir o controle do seu nível|
+| NC02| CR03<br><br>CR04| Permitir controle de ingredientes<br><br>Permitir a busca de receitas por ingrediente|
+| NC03| CR05<br><br><br>CR06<br><br><br>CR07<br><br><br>CR08| Permitir controle de receitas<br><br>Permitir a busca de receitas utilizando _tags_<br><br>Permitir a avaliação de receitas<br><br>Permitir a criação de lista de receitas|
 
 ## 6 - Requisitos
 
@@ -104,14 +104,17 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 
 | Identificador da Característica | Identificador dos Requisitos | Descrição |
 |:---:|:---:|:---:|
-| CR01 | RF01<br><br><br>RF02<br><br><br>RF03<br><br><br>RF04<br><br><br>RF05 | O sistema deverá permitir a criação de um perfil no sistema<br><br>O sistema deverá permitir editar o perfil<br><br>O sistema deverá permitir visualizar o perfil<br><br>O sistema deverá permitir excluir o perfil<br><br>O sistema deverá permitir que o usuário receba o título de _cheff_ ao inserir uma receita|
-| CR02 | RF06<br><br>RF07 | O sistema deverá permitir que o usuário aprove uma receita<br><br>O sistema deverá permitir que o usuário desaprove uma receita|
-| CR03 | RF08<br><br><br>RF09<br><br><br>RF10<br><br><br>RF11 | O sistema deverá permitir a inserção de um ingrediente no banco de dados<br><br>O sistema deverá permitir editar o ingreditente<br><br>O sistema deverá permitir visualizar o ingrediente<br><br>O sistema deverá permitir excluir o ingrediente|
-| CR05 | RF12<br><br><br>RF13<br><br><br>RF14<br><br><br>RF15 | O sistema deverá permitir a inserção de uma receita no banco de dados<br><br>O sistema deverá permitir editar a receita<br><br>O sistema deverá permitir visualizar a receita<br><br>O sistema deverá permitir excluir a receita|
-| CR06 | RF16 | O sistema deverá permitir pesquisar as receitas através da selação de ingredientes|
+| CR01 | RF01<br><br><br>RF02<br><br><br>RF03<br><br><br>RF04 | O sistema deverá permitir a criação de um perfil<br><br><br>O sistema deverá permitir a edição de um perfil<br><br><br>O sistema deverá permitir a visualização de um perfil<br><br><br>O sistema deverá permitir a exclusão de um perfil|
+| CR02 | RF05 | O sistema deverá permitir a mudança de nível de um usuário|
+| CR03 | RF06<br><br><br>RF07<br><br><br>RF08<br><br><br>RF09 | O sistema deverá permitir a inserção de um ingrediente <br><br>O sistema deverá permitir a edição de um ingrediente<br><br>O sistema deverá permitir a visualização de um ingrediente<br><br>O sistema deverá permitir a exclusão de um ingrediente|
+| CR04 | RF10 | O sistema deverá permitir a pesquisa de receitas através da seleção de ingredientes |
+| CR05 | RF11<br><br><br>RF12<br><br><br>RF13<br><br><br>RF14 | O sistema deverá permitir a inserção de uma receita<br><br>O sistema deverá permitir a edição de uma receita<br><br>O sistema deverá permitir a visualização de uma receita<br><br>O sistema deverá permitir a exclusão de uma receita|
+| CR06 | RF15 | O sistema deverá permitir que a busca de receitas seja filtrada por _tags_|
+| CR07 | RF16<br><br>RF17<br><br>RF18 | O sistema deverá permitir que o usuário aprove uma receita<br><br>O sistema deverá permitir que o usuário desaprove uma receita<br><br>O sistema deverá permitir a visualização do índice de aprovação da receita |
+| CR08 | RF19<br><br><br>RF20<br><br><br>RF21<br><br><br>RF22<br><br>RF23 | O sistema deverá permitir a inserção de uma lista<br><br>O sistema deverá permitir a edição de uma lista<br><br>O sistema deverá permitir a visualização de uma lista<br><br>O sistema deverá permitir a exclusão de uma lista<br><br>O sistema deverá permitir a visualização de receitas por meio de _tags_|
 
 ### 6.2 - Não-funcionais
 
 | Identificador da Característica | Identificador dos Requisitos | Descrição |
 |:---:|:---:|:---:|
-| CRNF01 | RNF01| O sistema deverá verificar se perfil de usuário já existe no sistema
+| CRNF01 | RNF01| O sistema deverá verificar se perfil de usuário já existe no sistema |

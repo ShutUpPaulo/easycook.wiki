@@ -5,7 +5,8 @@
 | 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo|
 | 22/08/2016| 0.2| Atualização do documento até a seção 3.3| Felipe e Leonardo|
 | 22/08/2016| 0.3| Atualização a partir da seção 3.3| Lucas|
-| 23/08/2016| 0.4| Atualização dos requisitos funcionais do sistema| Felipe, Leonardo, Lucas e Paulo|
+| 23/08/2016| 0.4| Inserção dos requisitos funcionais do sistema| Felipe, Leonardo, Lucas e Paulo|
+| 25/08 /2016 | 0.5 | Inserção dos requisitos não-funcionais | Leonardo |
 
 ***
 ## 1 - Introdução
@@ -115,6 +116,7 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 
 ### 6.2 - Não-funcionais
 
-| Identificador da Característica | Identificador dos Requisitos | Descrição |
+| Identificador do Requisito | Categoria | Descrição |
 |:---:|:---:|:---:|
-| CRNF01 | RNF01| O sistema deverá verificar se perfil de usuário já existe no sistema |
+| RNF01| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
+| RNF02 | Usabilidade | O sistema deverá fornecer retorno às ações dos usuários, por meio da exibição de mensagens explicativas |

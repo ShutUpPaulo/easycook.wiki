@@ -2,11 +2,11 @@
 
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
-| 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo|
-| 22/08/2016| 0.2| Atualização do documento até a seção 3.3| Felipe e Leonardo|
-| 22/08/2016| 0.3| Atualização a partir da seção 3.3| Lucas|
-| 23/08/2016| 0.4| Inserção dos requisitos funcionais do sistema| Felipe, Leonardo, Lucas e Paulo|
-| 25/08 /2016 | 0.5 | Inserção dos requisitos não-funcionais | Leonardo |
+| 18/08/2016| 0.1| Criação da estrutura do Documento| Paulo M. |
+| 22/08/2016| 0.2| Atualização do documento até a seção 3.3| Felipe D. e Leonardo C.|
+| 22/08/2016| 0.3| Atualização a partir da seção 3.3| Lucas R. |
+| 23/08/2016| 0.4| Inserção dos Requisitos Funcionais | Felipe D., Leonardo C., Lucas R. e Paulo M.|
+| 25/08/2016 | 0.5 | Inserção dos Requisitos Não-Funcionais e _Fishbone_ | Leonardo C.|
 
 ***
 ## 1 - Introdução
@@ -25,14 +25,16 @@ Foi utilizado um _framework_ de descrição de problemas para apresentar de form
 | :---: |:---|
 | **O problema:**| Não conseguir cozinhar|
 | **Afeta:**| Pessoas que querem fazer receitas mas não fazem ideia de por onde começar|
-| **Cujo impacto é:**| Prejuízo na saúde das pessoas que acabam tendendo a consumir _fast food_ ou alimentos instantâneos, com muitos elementos nocivos à saúde.|
+| **Cujo impacto é:**| Prejuízo na saúde das pessoas que acabam tendendo a consumir _fast-food_ ou alimentos instantâneos, com muitos elementos nocivos à saúde.|
 | **Uma solução bem sucedida seria:**| Um sistema que auxiliasse a pessoa a elaborar um prato com os ingredientes disponíveis em sua casa, diferente de outras opções que apenas listam as receitas.|
 
 ### 2.2 - Diagrama de causa-efeito
 
 O diagrama de causa-efeito, também conhecido como _fishbone_, apresenta as principais causas que levam ao problema. A figura abaixo apresenta as causas e o problema principal que levam ao _EasyCook_.
 
-Figura 1 - Fishbone. Fonte: Autor.
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/fishbone.png)
+
+Figura 1 - _Fishbone_. Fonte: Autor.
 
 ### 2.3 - Sentença de posição do produto
 
@@ -57,9 +59,9 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 
 | Responsabilidades| Descrição| Nome|
 |:---:|:---:|:---:|
-| Desenvolvedor| Responsável por desenvolver e testar o sistema de acordo com as regras predefinidas | Felipe Duerno, Leonardo Cambraia, Lucas Rufino, Paulo Markes |
-| Gerente de projeto| Responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_ | Paulo Markes |
-| Revisor| Responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na manutenção da qualidade dos artefatos gerados | Leonardo Cambraia |
+| Desenvolvedor| Responsável por desenvolver e testar o sistema de acordo com as regras predefinidas | Felipe D., Leonardo C., Lucas R., Paulo M. |
+| Gerente de projeto| Responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_ | Paulo M. |
+| Revisor| Responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na manutenção da qualidade dos artefatos gerados | Leonardo C. |
 
 ### 3.2 - Descrição dos usuários
 
@@ -77,7 +79,7 @@ A tabela abaixo apresenta as necessidades identificadas até o momento e as solu
 
 | Identificador | Necessidade | Soluções Propostas |
 |:---:|:---:|:---:|
-| NC01| Gerenciar Usuário| Sistema de Login e gerenciamento de papéis|
+| NC01| Gerenciar Usuário| Sistema de _login_ e gerenciamento de papéis|
 | NC02| Gerenciar Ingredientes| Página para a inclusão, exclusão e edição de ingredientes|
 | NC03| Gerenciar Receitas| Página para inclusão, exclusão, edição e avaliação de receitas|
 
@@ -96,8 +98,6 @@ A partir da análise das necessidades observadas no [Tópico 3.3](#pnue), foi po
 | NC03| CR05<br><br><br>CR06<br><br><br>CR07<br><br><br>CR08| Permitir controle de receitas<br><br>Permitir a busca de receitas utilizando _tags_<br><br>Permitir a avaliação de receitas<br><br>Permitir a criação de lista de receitas|
 
 ## 6 - Requisitos
-
-Os requisitos estão distintos em funcionais e não funcionais.
 
 ### 6.1 - Funcionais
 

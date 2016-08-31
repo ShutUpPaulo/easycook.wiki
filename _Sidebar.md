@@ -16,7 +16,7 @@
 * Especificações dos Casos de Uso
 * Especificação suplementar
 * Documento de Arquitetura
-* Folha de Estilo (Folha-de-Estilo)
+* [Folha de Estilo] (Folha-de-Estilo)
 
 ###### Fase de Construção
 * Padrões GRASP

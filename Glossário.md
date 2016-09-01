@@ -1,4 +1,4 @@
-# Bem vindo ao Glossário! 
+# Bem vindo ao Glossário!
 
 ### [Siglas](Glossário#siglas)
 
@@ -12,7 +12,7 @@
 ***
 ## Siglas
 
-API - _Application Programming Interface_ ou, em português, Interface de Programação de Aplicações. 
+API - _Application Programming Interface_ ou, em português, Interface de Programação de Aplicações.
 
 CR - Características. Sigla utilizada para auxiliar na rastreabilidade das características do sistema.
 
@@ -82,6 +82,10 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### L
 
+**Lista (ou Lista de Receitas) -** No contexto desse projeto, referem-se à um conjunto de receitas agrupadas, tendo como identificador uma característica em comum.
+
+    Exemplos: doces, frutos do mar e salgadas.
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### M
@@ -107,6 +111,7 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### R
+**Receita -** No contexto desse projeto, refere-se ao conjunto de instruções de preparo de determinado alimento, junto aos utensílios e eletrodomésticos necessários para a preparação do mesmo.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -121,9 +126,11 @@ SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das m
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### U
-
 **Usuário -** Termo associado a quem irá interagir com o sistema de forma direto.
 
+**Utensílios -** No contexto desse projeto, referem-se aos equipamentos necessários para a preparação dos alimentos.
+
+    Exemplos: bacias, garfos e triturador de alho.
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### V

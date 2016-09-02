@@ -8,10 +8,10 @@
 
 ##  Especificações dos Casos de Uso
 
-1. [Criar Perfil](Caso-de-Uso:-Criar-Perfil);
+1. [Criar Perfil](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso:-Criar-Perfil);
 
-2. [Editar Perfil](Caso-de-Uso:-Editar-Perfil);
+2. [Editar Perfil](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso:-Editar-Perfil);
 
-3. [Visualizar Perfil](Caso-de-Uso:-Visualizar-Perfil);
+3. [Visualizar Perfil](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso:-Visualizar-Perfil);
 
-4. [Excluir Perfil](Caso-de-Uso:-Excluir-Perfil);
+4. [Excluir Perfil](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso:-Excluir-Perfil);

@@ -2,10 +2,10 @@
 
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
-| 18/08/2016| 0.1| Criação da estrutura do documento| Paulo M. |
+| 18/08/2016| 0.1| Criação da estrutura do documento| Paulo C. |
 | 22/08/2016| 0.2| Atualização do documento até a seção 3.3| Felipe D. e Leonardo C.|
 | 22/08/2016| 0.3| Atualização a partir da seção 3.3| Lucas R. |
-| 23/08/2016| 0.4| Inserção dos Requisitos Funcionais | Felipe D., Leonardo C., Lucas R. e Paulo M.|
+| 23/08/2016| 0.4| Inserção dos Requisitos Funcionais | Felipe D., Leonardo C., Lucas R. e Paulo C.|
 | 25/08/2016 | 0.5 | Inserção dos Requisitos Não-Funcionais e _Fishbone_ | Leonardo C.|
 
 ***

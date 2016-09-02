@@ -3,7 +3,7 @@
 ###### Fase de Concepção
 
 * Diagrama de Classes
-* Diagrama de Casos de Uso
+* Diagrama de Casos de Uso (Diagrama-de-Casos-de-Uso)
 * [Documento de Visão] (Documento-de-Visão)
 * [Glossário] (Glossário)
 * [Plano de Iterações] (Plano-de-Iterações)

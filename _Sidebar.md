@@ -13,9 +13,8 @@
 * [Diagramas de Sequência](Diagramas de Sequência)
 * [Diagrama de Classes](Diagrama de Classes)
 * [Especificações dos Casos de Uso](Especificações-dos-Casos-de-Uso)
-* [Folha de Estilo] (Folha-de-Estilo)
 * [Modelo de Domínio](Modelo de Domínio)
 
 ###### Fase de Construção
-* Padrões GRASP
-* Padrões GOF
+
+* [Folha de Estilo] (Folha-de-Estilo)

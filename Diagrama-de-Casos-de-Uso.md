@@ -1,3 +1,12 @@
+### Histórico de Versão
+
+| Data| Versão| Descrição| Autor|
+|:---:|:---:|:---:|:---:|
+| xx/08/2016| 0.1| Criação do Diagrama de Casos de Uso| Lucas R. |
+
+***
+
+
 ## Diagrama de Casos de Uso
 
 ### Visão Completa

@@ -5,6 +5,7 @@
 | 18/08/2016| 0.1| Criação da estrutura do documento| Paulo Markes|
 | 18/08/2016| 0.2| Elaboração do documento| Lucas Rufino, Paulo Markes|
 | 22/08/2016| 1.0| Inserção do cronograma | Paulo Markes|
+| 02/09/2016| 1.1| Atualização do cronograma | Paulo Markes|
 
 ***
 
@@ -31,7 +32,6 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Mapear Diagrama de Classes | Paulo |
 | | | Elaborar Diagrama de Sequência | Leonardo |
 | | | Definir Folha de Estilo | Felipe |
-| | **Construção** | Realizar Dojô de _Ruby on Rails_ | Felipe |
 | | | Iniciar desenvolvimento do Caso de Uso priorizado | Lucas |
 | | | | |
 | **02** | **Concepção** | Atualizar  Documento de Visão | Leonardo |
@@ -43,6 +43,7 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Elaborar Contrato de Operações | Paulo | 
 | | | Elaborar Documento de Arquitetura | Felipe |
 | | **Construção** | Atualizar código já desenvolvido | Leonardo |
+| | **Construção** | Realizar Dojô de _Ruby on Rails_ | Felipe |
 | | | Iniciar desenvolvimento de testes | Lucas |
 | | | Dar continuidade ao desenvolvimento do código | Felipe |
 

@@ -2,7 +2,7 @@
 
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
-| 02/09/2016| 0.1| Criação da estrutura do documento e adição dos casos de Uso referentes ao perfil (UC 01 ao 04)| Paulo C. |
+| 02/09/2016| 0.1| Criação da estrutura do documento e adição dos casos de Uso referentes ao perfil (UC 01 ao 04)| Paulo M. |
 
 ***
 

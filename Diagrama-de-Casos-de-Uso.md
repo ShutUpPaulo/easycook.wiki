@@ -1,3 +1,17 @@
-### Diagrama de Casos de Uso
+## Diagrama de Casos de Uso
+
+### Visão Completa
 
 ![](https://github.com/ShutUpPaulo/easycook/wiki/images/diagrama_casos_uso.png)
+
+### Fluxo Principal
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/diagrama_1.png)
+
+### Fluxo de Usuário
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/diagrama_2.png)
+
+### Fluxo de Administrador
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/diagrama_3.png)

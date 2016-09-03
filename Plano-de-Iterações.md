@@ -2,10 +2,10 @@
 
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
-| 18/08/2016| 0.1| Criação da estrutura do documento| Paulo Markes|
-| 18/08/2016| 0.2| Elaboração do documento| Lucas Rufino, Paulo Markes|
-| 22/08/2016| 1.0| Inserção do cronograma | Paulo Markes|
-| 02/09/2016| 1.1| Atualização do cronograma | Paulo Markes|
+| 18/08/2016| 0.1| Criação da estrutura do documento| Paulo M. |
+| 18/08/2016| 0.2| Elaboração do documento| Lucas R. , Paulo M. |
+| 22/08/2016| 1.0| Inserção do cronograma | Paulo M. |
+| 02/09/2016| 1.1| Atualização do cronograma | Paulo M. |
 
 ***
 

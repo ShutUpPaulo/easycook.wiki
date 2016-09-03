@@ -1,7 +1,7 @@
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
-| 02/09/2016| 1.0| Criação do Documento e inserção das Regras 01 e 02| Paulo C.|
+| 02/09/2016| 1.0| Criação do Documento e inserção das Regras 01 e 02| Paulo M.|
 
 **Descrição:**
 

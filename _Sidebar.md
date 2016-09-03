@@ -1,4 +1,4 @@
-##### FASES DE DESENVOLVIMENTO DO PROJETO
+##### Artefatos do _EasyCook_
 
 ###### Fase de Concepção
 

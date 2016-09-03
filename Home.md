@@ -10,8 +10,10 @@ Ah, e você ainda pode montar listas de receitas temáticas, para melhorar a exp
 
 Não deixe de acompanhar o desenvolvimento desta ferramenta! EasyCook: _Cozinhar nunca foi tão prático._
 
-### Equipe do projeto:
+### Quem somos:
  
+Somos alunos da Universidade de Brasília, Campus FGA-Gama, do curso de Engenharia de Software. Esse projeto teve seu desenvolvimento iniciado durante o segundo semestre letivo, na disciplina de Desenho de Software. Abaixo você pode acompanhar um pouco do nosso uso do GitHub.
+
 * [Felipe Duerno](https://github.com/Duerno)
 * [Leonardo Cambraia](https://github.com/cambraia)
 * [Lucas Rufino](https://github.com/lucaslrt)

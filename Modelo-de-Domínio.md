@@ -6,3 +6,5 @@
 
 ***
 
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/modelo_dominio.png)
+

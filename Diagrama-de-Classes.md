@@ -2,7 +2,7 @@
 
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
-| 26/08/2016| 0.1| Criação do Diagrama de Classes| Leonardo C. |
+| 31/08/2016| 0.1| Criação do Diagrama de Classes| Leonardo C. |
 
 ***
 

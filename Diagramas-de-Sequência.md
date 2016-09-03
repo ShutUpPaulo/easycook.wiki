@@ -7,3 +7,4 @@
 
 ***
 
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequencia_usuario_nao.png)

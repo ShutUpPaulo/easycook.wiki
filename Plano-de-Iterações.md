@@ -26,10 +26,10 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Elaborar Glossário | Felipe |
 | | | Identificar Regras de Negócio | Leonardo |
 | | | Mapear Diagrama de Caso de Uso | Lucas |
-| | | Mapear Diagrama de Classes | Paulo |
 | |  **Elaboração** | Priorizar Casos de Uso | Lucas |
 | | | Especificar Caso de Uso priorizado| Leonardo |
-| | | Iniciar Documento de Especificação Suplementar | Paulo |
+| | | Mapear Diagrama de Classes | Paulo |
+| | | Elaborar Diagrama de Sequência | Leonardo |
 | | | Definir Folha de Estilo | Felipe |
 | | **Construção** | Realizar Dojô de _Ruby on Rails_ | Felipe |
 | | | Iniciar desenvolvimento do Caso de Uso priorizado | Lucas |

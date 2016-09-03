@@ -10,9 +10,7 @@
 
 ###### Fase de Elaboração
 
-* Contrato de Operação
 * [Diagramas de Sequência](Diagramas de Sequência)
-* Documento de Arquitetura
 * [Diagrama de Classes](Diagrama de Classes)
 * [Especificações dos Casos de Uso](Especificações-dos-Casos-de-Uso)
 * [Folha de Estilo] (Folha-de-Estilo)

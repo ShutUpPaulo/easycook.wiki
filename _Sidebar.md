@@ -2,8 +2,8 @@
 
 ###### Fase de Concepção
 
-* [Diagrama de Classes](Diagrama de Classes)
 * [Diagrama de Casos de Uso] (Diagrama-de-Casos-de-Uso)
+* [Diagrama de Classes](Diagrama de Classes)
 * [Documento de Visão] (Documento-de-Visão)
 * [Glossário] (Glossário)
 * [Plano de Iterações] (Plano-de-Iterações)
@@ -12,6 +12,7 @@
 ###### Fase de Elaboração
 
 * Contrato de Operação
+* [Diagramas de Sequência](Diagramas de Sequência)
 * [Modelo de Domínio](Modelo de Domínio)
 * [Especificações dos Casos de Uso](Especificações-dos-Casos-de-Uso)
 * Especificação suplementar

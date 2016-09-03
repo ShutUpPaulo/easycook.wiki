@@ -13,11 +13,10 @@
 
 * Contrato de Operação
 * [Diagramas de Sequência](Diagramas de Sequência)
-* [Modelo de Domínio](Modelo de Domínio)
-* [Especificações dos Casos de Uso](Especificações-dos-Casos-de-Uso)
-* Especificação suplementar
 * Documento de Arquitetura
+* [Especificações dos Casos de Uso](Especificações-dos-Casos-de-Uso)
 * [Folha de Estilo] (Folha-de-Estilo)
+* [Modelo de Domínio](Modelo de Domínio)
 
 ###### Fase de Construção
 * Padrões GRASP

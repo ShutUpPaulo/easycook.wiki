@@ -12,7 +12,7 @@
 ###### Fase de Elaboração
 
 * Contrato de Operação
-* Modelo de Domínio
+* [Modelo de Domínio](Modelo de Domínio)
 * [Especificações dos Casos de Uso](Especificações-dos-Casos-de-Uso)
 * Especificação suplementar
 * Documento de Arquitetura

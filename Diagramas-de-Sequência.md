@@ -9,3 +9,8 @@
 
 ![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequencia_usuario_nao.png)
 Figura 1 - Diagrama de sequência do "Usuário Não-Registrado" executando a funcionalidade "Iniciar Nova Pesquisa". Fonte: Autor.
+
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/diagrama_sequencia_admin_manter_ingredientes.png)
+
+Figura 2 - Diagrama de sequência do "Administrador" executando a funcionalidade "Manter Ingredientes". Fonte: Autor.

@@ -19,20 +19,6 @@ Para realizar uma análise automatizada da qualidade do código do _EasyCook_, a
 ### Layout do código fonte
 
 * O código deve sempre ser escrito em inglês, a língua da linguagem _Ruby_.
-* Use um **tab** por nível de recuo (conhecido como _hard tab_).
-
-```Ruby
-# ruim - dois espaços
-def algum_metodo
-    fazer_algo
-end
-
-# bom - um tab
-def algum_metodo
-	fazer_algo
-end
-```
-
 * Evite o formato de linha único para as definições de classe sem corpo.
 
 ```Ruby
@@ -125,11 +111,11 @@ email_com_nome = "#{usuario.nome} <#{usuario.email}>"
 * Prefira o uso de aspas simples, a não ser que você precise utilizar interpolação ou símbolos especiais, como `\t`, `\n`, `'` e etc.
 
 ```Ruby
-# bad
-name = "Bozhidar"
+# ruim
+nome = "Brasil"
 
-# good
-name = 'Bozhidar'
+# bom
+nome = 'Brasil'
 ```
 
 ## 3 - Utilização do RuboCop

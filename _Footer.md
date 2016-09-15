@@ -1,1 +1,1 @@
-**EasyCook Team** | [Início](Home)
+**Time EasyCook** | [Início](Home)

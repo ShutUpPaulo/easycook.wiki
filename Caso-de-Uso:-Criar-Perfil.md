@@ -8,7 +8,7 @@
 **Descrição:**
 
 Esse caso de uso permite que um usuário do sistema criar seu perfil para login.
-	
+
 **Ator Principal:**
 
 Usuário do sistema interessado em se cadastrar para ter acesso à mais funcionalidades.
@@ -31,7 +31,7 @@ Não há pré-condições para realizar este caso de uso.
 2. O sistema apresenta a mensagem **[MSG02]**.
 3. O sistema retorna ao passo 3 do fluxo principal.
 4. O fluxo de exceção é encerrado.
-	
+
 **Mensagens**
 
 **MSG01** - "Perfil criado com sucesso. Seja bem vindo à nossa comunidade!"

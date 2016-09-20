@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Visualizar Perfil
+# Especificação de caso de uso - Visualizar Perfil
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
@@ -8,7 +8,7 @@
 **Descrição:**
 
 Esse caso de uso permite que um usuário possa visualizar os dados de seu perfil.
-	
+
 **Ator Principal:**
 
 Usuário registrado no sistema.

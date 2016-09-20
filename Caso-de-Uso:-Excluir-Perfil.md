@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Excluir Perfil
+# Especificação de caso de uso - Excluir Perfil
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
@@ -8,7 +8,7 @@
 **Descrição:**
 
 Esse caso de uso permite que um usuário exclua seu perfil.
-	
+
 **Ator Principal:**
 
 Usuário do sistema.
@@ -22,7 +22,7 @@ O usuário deve estar logado no sistema.
 1. O usuário seleciona a opção para excluir perfil.
 2. O sistema apresenta a mensagem de confirmação **[MSG01]**.
 3. O usuário confirma a exclusão do seu perfil.
-4. O sistema apresenta a mensagem de confirmação de exclusão **[MSG02]**. 
+4. O sistema apresenta a mensagem de confirmação de exclusão **[MSG02]**.
 5. O caso de uso é encerrado.
 
 **Mensagens**

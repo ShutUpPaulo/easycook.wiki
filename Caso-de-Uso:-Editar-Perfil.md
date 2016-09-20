@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Editar Perfil
+# Especificação de caso de uso - Editar Perfil
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
@@ -8,7 +8,7 @@
 **Descrição:**
 
 Esse caso de uso permite um usuário editar seu perfil.
-	
+
 **Ator Principal:**
 
 Usuário registrado no sistema.
@@ -31,7 +31,7 @@ O usuário deve estar logado no sistema.
 2. O sistema apresenta a mensagem **[MSG02]**.
 3. O sistema retorna ao passo 2 do fluxo principal.
 4. O fluxo de exceção é encerrado.
-	
+
 **Mensagens**
 
 **MSG01** - "Alterações salvas."

@@ -15,15 +15,13 @@ Cozinheiro ou visitante interessado em encontrar alguma receita.
 
 **Pré-condições:**
 
-Deve haver ao menos um ingrediente no banco.
+O usuário deverá ter selecionado os ingredientes da receita.
 
 **Fluxo Principal - Pesquisar Receita:**
 
-1. O usuário digita os ingredientes em um campo.
-2. O sistema dinamicamente apresenta os ingredientes em pequenas checkboxes para facilitar a escolha dos mesmos.
-3. O sistema dinamicamente apresenta a lista das receitas que contém os ingredientes selecionados.
-4. O usuário seleciona a receita desejada caso essa esteja contida no banco de dados.
-5. O caso de uso é encerrado.
+1. O sistema dinamicamente apresenta a lista das receitas que contém os ingredientes previamente selecionados.
+2. O usuário seleciona a receita desejada caso essa esteja contida no banco de dados.
+3. O caso de uso é encerrado.
 
 **Fluxo de Exceção 1(FE1):**
 

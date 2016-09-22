@@ -6,6 +6,7 @@
 | 18/08/2016| 0.2| Elaboração do documento| Lucas R. , Paulo M. |
 | 22/08/2016| 1.0| Inserção do cronograma | Paulo M. |
 | 02/09/2016| 1.1| Atualização do cronograma | Paulo M. |
+| 22/09/2016| 1.2| Cronograma da Iteração 3 | Paulo M. |
 
 ***
 
@@ -34,6 +35,7 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Definir Folha de Estilo | Felipe |
 | | | Iniciar desenvolvimento do Caso de Uso priorizado | Lucas |
 | | | | |
+| | | | |
 | **02** | **Concepção** | Atualizar  Documento de Visão | Leonardo |
 | | | Atualizar Diagrama de Classes | Lucas |
 | | | Revisar dados referentes à primeira apresentação | Paulo |
@@ -46,6 +48,8 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Realizar Dojô de _Ruby on Rails_ | Felipe |
 | | | Iniciar desenvolvimento de testes | Lucas |
 | | | Dar continuidade ao desenvolvimento do código | Felipe |
+| | | | |
+| | | | |
 | **03** | **Concepção** | Iniciar Planejamento da Gamificação | Paulo |
 | | | Atualizar Documento de Visão (referente à gamificação) | Lucas |
 | | **Elaboração** | Realizar resumo dos padrões GRASP | Paulo |

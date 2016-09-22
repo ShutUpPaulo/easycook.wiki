@@ -1,6 +1,6 @@
 # Especificação de caso de uso - Criar Perfil
 
-##Histórico de Versão
+## Histórico de Versão
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 02/09/2016| 1.0| Criação do Documento| Paulo C.|

@@ -24,7 +24,7 @@ Sem pré condições.
 3. O usuário seleciona o ingrediente desejado caso essa esteja contida no banco de dados.
 4. O caso de uso é encerrado.
 
-**Fluxo de Exceção 1(FE1):**
+**Fluxo de Exceção 1 (FE1):**
 
 1. Nenhuma receita contém os ingredientes selecionados pelo usuário.
 2. O sistema apresenta a mensagem **[MSG01]**.

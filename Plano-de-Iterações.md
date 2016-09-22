@@ -43,9 +43,22 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Elaborar Contrato de Operações | Paulo | 
 | | | Elaborar Documento de Arquitetura | Felipe |
 | | **Construção** | Atualizar código já desenvolvido | Leonardo |
-| | **Construção** | Realizar Dojô de _Ruby on Rails_ | Felipe |
+| | | Realizar Dojô de _Ruby on Rails_ | Felipe |
 | | | Iniciar desenvolvimento de testes | Lucas |
 | | | Dar continuidade ao desenvolvimento do código | Felipe |
+| **03** | **Concepção** | Iniciar Planejamento da Gamificação | Paulo |
+| | | Atualizar Documento de Visão (referente à gamificação) | Lucas |
+| | **Elaboração** | Realizar resumo dos padrões GRASP | Paulo |
+| | | Definir padrões GRASP a serem utilizados | Felipe |
+| | | Elaborar protótipos de baixa fidelidade | Lucas |
+| | | Atualizar Diagrama de Classes com os padrões GRASP selecionados | Leonardo |
+| | |  Validar priorização dos Casos de Uso | Lucas |
+| | **Construção** | Sanar dívidas técnicas da Iteração passada | Felipe |
+| | | Definir tarefas da iteração de acordo com os Casos de Uso priorizados | Leonardo |
+| | | Verificar estudos de _Front-End_ da equipe | Leonardo |
+| | | Verificar qualidade dos testes | Paulo |
+| | | Verificar aplicação correta dos padrões | Felipe |
+
 
 ## 4 - Refinamento da documentação
 

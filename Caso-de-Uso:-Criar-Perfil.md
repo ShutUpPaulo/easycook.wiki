@@ -7,7 +7,7 @@
 
 **Descrição:**
 
-Esse caso de uso permite que um usuário do sistema criar seu perfil para login.
+Esse caso de uso permite a um usuário do sistema criar seu perfil para login.
 
 **Ator Principal:**
 

@@ -15,24 +15,23 @@ Usuário do sistema.
 
 **Pré-condições:**
 
-1. O Administrador deve estar logado no sistema.
-2. O Administrador deve ter estar na página de visualização de ingredientes.
+O usuário deve estar logado no sistema.
 
 **Fluxo Principal - Excluir perfil:**
 
-1. O administrador seleciona a opção para excluir o ingrediente selecionado.
+1. O usuário seleciona a opção para excluir perfil.
 2. O sistema apresenta a mensagem de confirmação **[MSG01]**.
-3. O administrador confirma a exclusão do ingrediente.
+3. O usuário confirma a exclusão do seu perfil.
 4. O sistema apresenta a mensagem de confirmação de exclusão **[MSG02]**.
 5. O caso de uso é encerrado.
 
 **Mensagens**
 
-**MSG01** - "Você deseja deletar esse ingrediete?"
+**MSG01** - "Você quer realmente nos abandonar?".
 
-**MSG02** - "Ingrediente excluído."
+**MSG02** - "Perfil excluído. Você está livre agora :'("
 
 
 **Pós-condições:**
 
-O sistema deve levar o usuário para a página de visualização de ingredientes.
+Não se aplica.

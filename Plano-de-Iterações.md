@@ -62,7 +62,7 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Verificar estudos de _Front-End_ da equipe | Leonardo |
 | | | Verificar qualidade dos testes | Paulo |
 | | | Verificar aplicação correta dos padrões | Felipe |
-
+| | | Deenvolver Casos de Uso priorizados | Lucas |
 
 ## 4 - Refinamento da documentação
 

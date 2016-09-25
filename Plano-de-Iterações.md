@@ -24,7 +24,7 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 
 | Iteração| Fase| Atividade| Revisor| Início da Iteração | Fim da Iteração |
 |:---:|:-------:|:-----------------------:|:------------:|:---:|:---:|
-| **01** | **Concepção** | Elaborar Documento de Visão | Paulo | **15/08 **| **01/09** |
+| **01** | **Concepção** | Elaborar Documento de Visão | Paulo | **15/08** | **01/09** |
 | | | Elaborar Glossário | Felipe | | |
 | | | Identificar Regras de Negócio | Leonardo | | |
 | | | Mapear Diagrama de Caso de Uso | Lucas | | |
@@ -65,7 +65,7 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Deenvolver Casos de Uso priorizados | Lucas | | |
 | | | | | | |
 | | | | | | |
-| **04** | | | |** 16/10** | **03/11** |
+| **04** | | | | ** 16/10** | **03/11** |
 | | | | | | |
 | | | | | | |
 | **05** | | | | **06/11** | **20/11** |

@@ -1,4 +1,4 @@
-# Especificação de caso de uso - Criar Perfil
+# Especificação de caso de uso - Inserir Ingrediente
 
 ## Histórico de Versão
 | Data| Versão| Descrição| Autor|

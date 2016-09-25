@@ -3,7 +3,7 @@
 ## Histórico de Versão
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
-| 22/09/2016| 1.0| Criação do Documento| Lucas R.|
+| 25/09/2016| 1.0| Criação do Documento| Lucas R.|
 
 **Descrição:**
 

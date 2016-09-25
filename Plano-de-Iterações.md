@@ -65,7 +65,7 @@ O Plano de Iteração tem a função pra guiar o desenvolvimento do projeto, al�
 | | | Deenvolver Casos de Uso priorizados | Lucas | | |
 | | | | | | |
 | | | | | | |
-| **04** | | | | ** 16/10** | **03/11** |
+| **04** | | | | **16/10** | **03/11** |
 | | | | | | |
 | | | | | | |
 | **05** | | | | **06/11** | **20/11** |

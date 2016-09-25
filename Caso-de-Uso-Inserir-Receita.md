@@ -3,20 +3,20 @@
 ## Histórico de Versão
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
-| 22/09/2016| 1.0| Criação do Documento| Lucas R.|
+| 25/09/2016| 1.0| Criação do Documento| Lucas R.|
 
 **Descrição:**
 
-Esse caso de uso permite a um administrador do sistema inserir uma receita no banco de dados.
+Esse caso de uso permite a um usuário do sistema inserir uma receita no banco de dados.
 
 **Ator Principal:**
 
-Administrador do sistema.
+Usuário registrado no sistema (Cozinheiro ou Administrador).
 
 **Pré-condições:**
 
-1. O Administrador deve estar logado no sistema.
-2. O Administrador deve ter estar na página de visualização de receitas.
+1. O usuário deve estar logado no sistema.
+2. O usuário deve ter estar na página de visualização de receitas.
 
 **Fluxo Principal - Criar perfil:**
 

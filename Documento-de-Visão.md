@@ -112,7 +112,7 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 | CR05 | RF11<br><br><br>RF12<br><br><br>RF13<br><br><br>RF14 | O sistema deverá permitir a inserção de uma receita<br><br>O sistema deverá permitir a edição de uma receita<br><br>O sistema deverá permitir a visualização de uma receita<br><br>O sistema deverá permitir a exclusão de uma receita|
 | CR06 | RF15 | O sistema deverá permitir que a busca de receitas seja filtrada por _tags_|
 | CR07 | RF16<br><br>RF17<br><br>RF18 | O sistema deverá permitir que o usuário aprove uma receita<br><br>O sistema deverá permitir que o usuário desaprove uma receita<br><br>O sistema deverá permitir a visualização do índice de aprovação da receita |
-| CR08 | RF19<br><br><br>RF20<br><br><br>RF21<br><br><br>RF22<br><br>RF23 | O sistema deverá permitir a inserção de uma lista<br><br>O sistema deverá permitir a edição de uma lista<br><br>O sistema deverá permitir a visualização de uma lista<br><br>O sistema deverá permitir a exclusão de uma lista<br><br>O sistema deverá permitir a visualização de receitas por meio de _tags_|
+| CR08 | RF19<br><br><br>RF20<br><br><br>RF21<br><br><br>RF22<br> | O sistema deverá permitir a inserção de uma lista<br><br>O sistema deverá permitir a edição de uma lista<br><br>O sistema deverá permitir a visualização de uma lista<br><br>O sistema deverá permitir a exclusão de uma lista<br>|
 
 ### 6.2 - Não-funcionais
 

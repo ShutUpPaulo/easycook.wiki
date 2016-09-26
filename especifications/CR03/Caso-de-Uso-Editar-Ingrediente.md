@@ -11,7 +11,7 @@ Esse caso de uso permite um usuário editar um ingrediente.
 
 **Ator Principal:**
 
-Administrador registrado no sistema.
+Administrador.
 
 **Pré-condições:**
 

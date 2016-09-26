@@ -11,7 +11,7 @@ Esse caso de uso permite que um usuário exclua uma receita.
 
 **Ator Principal:**
 
-Usuário registrado no sistema (Cozinheiro ou Administrador).
+Usuário Registrado.
 
 **Pré-condições: Administrador**
 

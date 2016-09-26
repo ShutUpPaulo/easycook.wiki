@@ -11,7 +11,7 @@ Esse caso de uso permite a um usuário do sistema inserir uma receita no banco d
 
 **Ator Principal:**
 
-Usuário registrado no sistema (Cozinheiro ou Administrador).
+Usuário Registrado.
 
 **Pré-condições:**
 

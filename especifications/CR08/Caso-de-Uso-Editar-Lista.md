@@ -11,7 +11,7 @@ Esse caso de uso permite um usuário editar uma lista de receitas.
 
 **Ator Principal:**
 
-Usuário registrado no sistema (Cozinheiro ou Administrador).
+Usuário Registrado.
 
 **Pré-condições:**
 

@@ -11,7 +11,7 @@ Esse caso de uso permite que um usuário exclua seu perfil.
 
 **Ator Principal:**
 
-Usuário do sistema.
+Usuário Registrado.
 
 **Pré-condições:**
 

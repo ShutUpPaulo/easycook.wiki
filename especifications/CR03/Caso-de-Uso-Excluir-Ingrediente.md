@@ -11,7 +11,7 @@ Esse caso de uso permite que um usuário exclua um ingrediente.
 
 **Ator Principal:**
 
-Administrador do sistema.
+Administrador.
 
 **Pré-condições:**
 

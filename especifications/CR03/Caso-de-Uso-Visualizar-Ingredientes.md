@@ -11,7 +11,7 @@ Esse caso de uso permite que um usuário do sistema pesquise ingredientes que es
 
 **Ator Principal:**
 
-Cozinheiro ou visitante interessado em encontrar alguma receita.
+Usuário Não-Registrado.
 
 **Pré-condições:**
 

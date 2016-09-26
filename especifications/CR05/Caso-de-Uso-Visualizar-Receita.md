@@ -11,7 +11,7 @@ Esse caso de uso permite que um usuário visualize a descrição e o modo de pre
 
 **Ator Principal:**
 
-Cozinheiro ou visitante interessado na receita específica.
+Usuário Não-Registrado.
 
 **Pré-condições:**
 

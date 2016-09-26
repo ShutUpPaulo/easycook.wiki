@@ -11,7 +11,7 @@ Esse caso de uso permite um usuário editar seu perfil.
 
 **Ator Principal:**
 
-Usuário registrado no sistema.
+Usuário Registrado.
 
 **Pré-condições:**
 

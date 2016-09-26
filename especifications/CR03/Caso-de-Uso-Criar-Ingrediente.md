@@ -11,7 +11,7 @@ Esse caso de uso permite a um administrador do sistema inserir um ingrediente no
 
 **Ator Principal:**
 
-Administrador do sistema.
+Administrador.
 
 **Pré-condições:**
 

@@ -11,7 +11,7 @@ Esse caso de uso permite que um usuário possa visualizar os dados de seu perfil
 
 **Ator Principal:**
 
-Usuário registrado no sistema.
+Usuário Registrado.
 
 **Pré-condições:**
 

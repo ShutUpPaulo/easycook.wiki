@@ -22,11 +22,11 @@ Usuário Registrado.
 
 1. O cozinheiro deve estar logado no sistema.
 2. O cozinheiro deve ter estar na página de visualização de receitas.
-3. O cozinheiro só poderá excluir listas que o mesmo tenha criado.
+3. O cozinheiro só poderá excluir receitas que o mesmo tenha criado.
 
 **Fluxo Principal - Excluir perfil:**
 
-1. O usuário seleciona a opção para excluir a lista selecionado.
+1. O usuário seleciona a opção para excluir a receita selecionada.
 2. O sistema apresenta a mensagem de confirmação **[MSG01]**.
 3. O usuário confirma a exclusão da receita.
 4. O sistema apresenta a mensagem de confirmação de exclusão **[MSG02]**.

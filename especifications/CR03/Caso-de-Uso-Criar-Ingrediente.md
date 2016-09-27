@@ -11,12 +11,16 @@ Esse caso de uso permite a um administrador do sistema inserir um ingrediente no
 
 **Ator Principal:**
 
-Administrador.
+Administrador do sistema.
 
-**Pré-condições:**
+**Pré-condições: Administrador**
 
 1. O Administrador deve estar logado no sistema.
 2. O Administrador deve ter estar na página de visualização de ingredientes.
+
+**Pré-condições: Cozinheiro**
+1. O cozinheiro deve estar logado no sistema.
+2. O cozinheiro deve ter estar na página de criação de receitas.
 
 **Fluxo Principal - Criar perfil:**
 

@@ -8,3 +8,33 @@
 | 25/09/2016| 1.0| Reestruturação dos Diagramas de Sequência | Leonardo C. |
 
 ***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr01.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr02.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr03.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr04.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr05.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr06.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr07.png)
+
+***
+
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr08.png)

@@ -9,7 +9,7 @@
 
 ##  Especificações dos Casos de Uso
 
-1. [Manter Perfil](especifications/CR01/CR01.md)
+1. [Manter Perfil](https://github.com/ShutUpPaulo/easycook/wiki/CR01)
 
 2. [UC05 - Mudar Nível de Usuário](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR02/Caso-de-Uso-Mudar-Nível-de-Usuário.md)
 

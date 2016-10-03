@@ -3,7 +3,7 @@
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
 | 01/09/2016| 0.1| Criação do Diagrama de Casos de Uso| Lucas R. |
-| 02/10/2016| 0.1| Atualização do Diagrama de Casos de Uso| Lucas R. |
+| 02/10/2016| 0.2| Atualização do Diagrama de Casos de Uso| Lucas R. |
 
 ***
 

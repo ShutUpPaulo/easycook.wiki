@@ -1,4 +1,4 @@
-## Bem vindo à wiki do EasyCook !
+## Bem vindo à wiki do EasyCook!
 
 A wiki desse projeto visa apresentar todas as informações relacionadas ao projeto. No menu lateral direito é possível acessar toda a documentação, que está em evolução, assim como o software.
 

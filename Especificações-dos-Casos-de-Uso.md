@@ -24,3 +24,5 @@
 7. [Aprovar e Desaprovar Receita](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR07/CR07.md)
 
 8. [Manter Lista de Receitas](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR08/CR08.md)
+
+9. [Criar pagina aleatoria](https://github.com/ShutUpPaulo/easycook/wiki/Especificações-dos-Casos-de-Uso/pagina)

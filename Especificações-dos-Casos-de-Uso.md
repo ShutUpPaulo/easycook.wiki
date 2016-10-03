@@ -11,18 +11,16 @@
 
 1. [Manter Perfil](https://github.com/ShutUpPaulo/easycook/wiki/CR01)
 
-2. [UC05 - Mudar Nível de Usuário](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR02/Caso-de-Uso-Mudar-Nível-de-Usuário.md)
+2. [UC05 - Mudar Nível de Usuário](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso-Mudar-Nível-de-Usuário)
 
-3. [Manter Ingrediente](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR03/CR03.md)
+3. [Manter Ingrediente](https://github.com/ShutUpPaulo/easycook/wiki/CR03)
 
-4. [UC10 - Pesquisar Receitas](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR04/Caso-de-Uso-Pesquisar-Receitas.md)
+4. [UC10 - Pesquisar Receitas](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso-Pesquisar-Receitas)
 
-5. [Manter Receita](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR05/CR05.md)
+5. [Manter Receita](https://github.com/ShutUpPaulo/easycook/wiki/CR05)
 
-6. [UC15 - Buscar por Tags](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR06/Caso-de-Uso-Buscar-por-Tags.md)
+6. [UC15 - Buscar por Tags](https://github.com/ShutUpPaulo/easycook/wiki/Caso-de-Uso-Buscar-por-Tags)
 
-7. [Aprovar e Desaprovar Receita](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR07/CR07.md)
+7. [Aprovar e Desaprovar Receita](https://github.com/ShutUpPaulo/easycook/wiki/CR07)
 
-8. [Manter Lista de Receitas](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR08/CR08.md)
-
-9. [Criar pagina aleatoria](https://github.com/ShutUpPaulo/easycook/wiki/pagina-aleatoria)
+8. [Manter Lista de Receitas](https://github.com/ShutUpPaulo/easycook/wiki/CR08)

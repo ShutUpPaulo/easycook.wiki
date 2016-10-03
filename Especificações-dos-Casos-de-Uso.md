@@ -25,4 +25,4 @@
 
 8. [Manter Lista de Receitas](https://github.com/ShutUpPaulo/easycook/wiki/especifications/CR08/CR08.md)
 
-9. [Criar pagina aleatoria](https://github.com/ShutUpPaulo/easycook/wiki/Especificações-dos-Casos-de-Uso/pagina)
+9. [Criar pagina aleatoria](https://github.com/ShutUpPaulo/easycook/wiki/Especificações-dos-Casos-de-Uso/pagina-aleatoria)

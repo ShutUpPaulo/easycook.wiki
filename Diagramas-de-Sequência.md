@@ -8,6 +8,9 @@
 | 25/09/2016| 1.0| Reestruturação dos Diagramas de Sequência | Leonardo C. |
 
 ***
+Os diagramas de sequência do _EasyCook_ foram feitos com bases nas características do projeto, sendo assim, temos um total de 8 diagramas de sequência.
+***
+
 
 ![](https://github.com/ShutUpPaulo/easycook/wiki/images/sequence/cr01.png)
 

@@ -3,6 +3,7 @@
 | Data| Versão| Descrição| Autor|
 |:---:|:---:|:---:|:---:|
 | 31/08/2016| 0.1| Criação do Diagrama de Classes| Leonardo C. |
+| 02/10/2016| 0.2| Atualização do Diagrama de Classes| Felipe D., Lucas R., Paulo M. |
 
 ***
 

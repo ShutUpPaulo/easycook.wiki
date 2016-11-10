@@ -8,4 +8,4 @@
 
 ***
 
-![](https://github.com/ShutUpPaulo/easycook/wiki/images/classe.png)
+![](https://github.com/ShutUpPaulo/easycook/wiki/images/classe.png =250px)
